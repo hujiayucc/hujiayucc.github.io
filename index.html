@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="hujiayucc — Full-Stack Developer specializing in Android, Flutter, LSPosed modules, and on-device AI tooling." />
+  <title>hujiayucc | Developer Portfolio</title>
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = savedTheme || (prefersDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>hujiayucc</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#stack" data-i18n="nav.stack">Tech Stack</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="controls">
+        <button id="lang-toggle" class="icon-btn" type="button" aria-label="Switch language">
+          中文
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme">
+          <svg id="theme-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Bento -->
+    <section class="bento-grid hero-grid">
+      <article class="card hero-main">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Sichuan, China · Open Source Developer</p>
+        <h1 class="hero-title" data-i18n="hero.title">Hi 👋, I'm hujiayucc</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Full-Stack Developer building native Android apps, cross-platform Flutter tools, LSPosed modules, and on-device AI workflows.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/hujiayucc" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.95c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="btn btn-secondary" href="https://www.hujiayucc.cn/" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="hero.website">Personal Site</span>
+          </a>
+          <a class="btn btn-secondary" href="mailto:hujiayucc@qq.com">
+            <span data-i18n="hero.email">Email</span>
+          </a>
+        </div>
+      </article>
+
+      <aside class="card hero-meta">
+        <div class="meta-block">
+          <h2 class="card-label" data-i18n="focus.clientTitle">Client &amp; System Layer</h2>
+          <p class="card-text" data-i18n="focus.clientDesc">
+            Native Android (Jetpack Compose / NDK), cross-platform Flutter (Android / Windows / Linux), and LSPosed modules using libxposed, Shizuku, and KernelSU.
+          </p>
+        </div>
+        <div class="divider"></div>
+        <div class="meta-block">
+          <h2 class="card-label" data-i18n="focus.aiTitle">On-Device AI &amp; Tooling</h2>
+          <p class="card-text" data-i18n="focus.aiDesc">
+            Edge inference with ONNX Runtime, reverse-engineering workflows, low-token AI Agent Skills, and Model Context Protocol (MCP) plugins.
+          </p>
+        </div>
+        <div class="divider"></div>
+        <div class="orgs-row">
+          <span class="orgs-label" data-i18n="focus.orgs">Organizations</span>
+          <div class="orgs-links">
+            <a href="https://github.com/AndroidIDE-CN" target="_blank" rel="noopener noreferrer">@AndroidIDE-CN</a>
+            <a href="https://github.com/WuCup" target="_blank" rel="noopener noreferrer">@WuCup</a>
+            <a href="https://github.com/XiaoYuYC" target="_blank" rel="noopener noreferrer">@XiaoYuYC</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" data-i18n="projects.title">Featured Original Projects</h2>
+          <p class="section-desc" data-i18n="projects.subtitle">Selected open-source repositories built from scratch.</p>
+        </div>
+
+        <div class="filter-group" role="tablist" aria-label="Project categories">
+          <button class="filter-btn active" data-filter="all" type="button" data-i18n="filter.all">All</button>
+          <button class="filter-btn" data-filter="app" type="button" data-i18n="filter.app">Apps &amp; Modules</button>
+          <button class="filter-btn" data-filter="ai" type="button" data-i18n="filter.ai">AI &amp; Tooling</button>
+          <button class="filter-btn" data-filter="more" type="button" data-i18n="filter.more">More</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="stack" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" data-i18n="stack.title">Tech Stack &amp; Environment</h2>
+          <p class="section-desc" data-i18n="stack.subtitle">Languages, frameworks, and tools used in daily development.</p>
+        </div>
+      </div>
+
+      <div class="bento-grid stack-grid">
+        <article class="card">
+          <h3 class="card-label" data-i18n="stack.languages">Languages</h3>
+          <div class="tag-list">
+            <span class="tag">Kotlin</span>
+            <span class="tag">Java</span>
+            <span class="tag">C / C++</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Python</span>
+            <span class="tag">Dart</span>
+            <span class="tag">Go</span>
+            <span class="tag">Bash</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="card-label" data-i18n="stack.mobile">Mobile &amp; System</h3>
+          <div class="tag-list">
+            <span class="tag">Android SDK / NDK</span>
+            <span class="tag">Jetpack Compose</span>
+            <span class="tag">LSPosed / libxposed</span>
+            <span class="tag">Shizuku / KernelSU</span>
+            <span class="tag">Flutter</span>
+            <span class="tag">Gradle / CMake</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="card-label" data-i18n="stack.ai">AI &amp; Infrastructure</h3>
+          <div class="tag-list">
+            <span class="tag">ONNX Runtime</span>
+            <span class="tag">Gemini API</span>
+            <span class="tag">Google Cloud</span>
+            <span class="tag">MCP</span>
+            <span class="tag">Codex CLI</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Node.js</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="card-label" data-i18n="stack.env">Workspace</h3>
+          <div class="tag-list">
+            <span class="tag">Android Studio</span>
+            <span class="tag">IntelliJ IDEA</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Ubuntu</span>
+            <span class="tag">Debian</span>
+            <span class="tag">Windows 11</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <article class="card contact-card">
+        <div>
+          <h2 class="section-title" data-i18n="contact.title">Get in Touch</h2>
+          <p class="section-desc" data-i18n="contact.desc">
+            Open to discussions on Android internals, LSPosed modules, audio DSP, and AI developer tooling.
+          </p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:hujiayucc@qq.com">hujiayucc@qq.com</a>
+          <a class="btn btn-secondary" href="https://github.com/hujiayucc" target="_blank" rel="noopener noreferrer">github.com/hujiayucc</a>
+          <a class="btn btn-secondary" href="https://www.hujiayucc.cn/" target="_blank" rel="noopener noreferrer">hujiayucc.cn</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> hujiayucc</span>
+      <a href="https://github.com/hujiayucc/hujiayucc.github.io" target="_blank" rel="noopener noreferrer" data-i18n="footer.source">
+        View Source on GitHub
+      </a>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
